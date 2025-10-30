@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reel Style Page</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    .reel {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .reel img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0));
+      z-index: 2;
+    }
+
+    .actions {
+      position: absolute;
+      right: 20px;
+      bottom: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 25px;
+      z-index: 3;
+    }
+
+    .action-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .action-btn:hover {
+      transform: scale(1.1);
+    }
+
+    .action-btn svg {
+      width: 30px;
+      height: 30px;
+      fill: #fff;
+    }
+
+    .count {
+      font-size: 14px;
+      margin-top: 5px;
+    }
+
+    .page-info {
+      position: absolute;
+      bottom: 40px;
+      left: 20px;
+      z-index: 3;
+      font-size: 16px;
+    }
+
+    .play-btn {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 3;
+      width: 80px;
+      height: 80px;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .play-btn:hover {
+      background: rgba(255,255,255,0.4);
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+
+    .play-btn svg {
+      width: 40px;
+      height: 40px;
+      fill: #fff;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="reel">
+    <img src="https://imagecdn.live/images/webp/f7a6ae0b-794d-4240-82aa-6437238d0567.webp" alt="Reel Image">
+    <div class="overlay"></div>
+
+    <div class="actions">
+      <div class="action-btn">
+        <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 
+        4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 
+        14.76 3 16.5 3 19.58 3 22 5.42 
+        22 8.5c0 3.78-3.4 6.86-8.55 
+        11.54L12 21.35z"/></svg>
+        <div class="count">120</div>
+      </div>
+
+      <div class="action-btn">
+        <svg viewBox="0 0 24 24"><path d="M21 6h-2v9H5v2c0 
+        .55.45 1 1 1h11l4 4V7c0-.55-.45-1-1-1zM17 
+        12V4c0-.55-.45-1-1-1H3c-.55 0-1 
+        .45-1 1v12l4-4h10c.55 0 1-.45 1-1z"/></svg>
+        <div class="count">45</div>
+      </div>
+
+      <div class="action-btn">
+        <svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 
+        12.7a3.48 3.48 0 0 0 0-1.39l7.05-4.11a2.5 
+        2.5 0 1 0-.5-.86L8.4 10.44a3.5 3.5 0 1 0 0 
+        3.11l7.56 4.2c.46.64 1.21 1.05 2.04 
+        1.05a2.5 2.5 0 1 0 0-5z"/></svg>
+        <div class="count">12</div>
+      </div>
+    </div>
+
+    <div class="play-btn" onclick="redirect()">
+      <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+    </div>
+
+    <div class="page-info">Page Name</div>
+  </div>
+
+  <script>
+    function redirect() {
+      window.location.href = "https://abateadversity.com/wptjkbth?key=f0eb5f7693b184dbf816b534d624fd66";
+    }
+  </script>
+
+</body>
+</html>
